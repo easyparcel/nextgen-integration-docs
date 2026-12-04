@@ -305,7 +305,7 @@ At the top:
 - **Ship to This Customer** fills in a Delivery booking with their details. See [Ship to a customer](#ship-to-a-customer).
 - **⋯ (More)** for Edit, Merge, Split Customer, View Activity, Report a Problem and Delete Customer.
 - **Chat on WhatsApp** opens a WhatsApp chat with the customer's main phone.
-- A red **Do not contact** tag beside the name means nothing goes to this customer. See [Opt-outs and Do not contact](#opt-outs-and-do-not-contact).
+- A red **Do not contact** tag beside the name means this customer gets no campaigns or shipping updates. See [Opt-outs and Do not contact](#opt-outs-and-do-not-contact).
 
 When neither Send nor Ship to This Customer shows, **Edit** is a button of its own beside **⋯**. On a phone, Send and Ship to This Customer are at the top of **⋯**.
 
@@ -605,9 +605,7 @@ Open the profile, click **⋯ → Delete Customer**, choose a reason and confirm
 - The customer's profile, tags and notes are deleted.
 - Their shipments, store orders and chats stay where they are.
 - CRM keeps only their phone, email and chat id, marked as deleted, so the next sync doesn't bring the profile back. If they order or message you again, they start a new profile.
-- Their **Do not contact**, their consent records, the WhatsApp unsubscribes your team made and their opt-out history are deleted too.
-
-> When a deleted customer comes back, the only things that still stop campaigns to them are a STOP they sent (or a block in WhatsApp Blaster) and their email unsubscribes, which Email Marketing keeps, your team's included. Turn on **Do not contact** again if they asked never to be contacted.
+- Their **Do not contact**, the unsubscribes your team made and their consent records stay, filed under their phone, email or WhatsApp account. If they come back, these apply to the new profile, so a customer who asked never to be contacted still isn't.
 
 ### Report a problem with a profile
 
@@ -1041,8 +1039,8 @@ These depend on your organization having the product and on your role in it, not
 - **Every send follows your opt-outs.** Do not contact and unsubscribes apply to sends from WhatsApp Blaster and Email Marketing too, not only CRM.
 - **Singapore WhatsApp marketing needs consent on record.** CRM leaves out Singapore numbers and WhatsApp accounts without one when you send WhatsApp campaigns to CRM customers.
 - **Every change is recorded** in the Activity Log, including what EasyParcel Support does.
-- **You can delete a profile when a customer asks.** Their tags, notes, Do not contact and consent records go too (see [Delete a customer](#delete-a-customer)); their shipments, store orders and chats stay where they are.
-- **Opt-outs outlive Delete All.** Do not contact marks, unsubscribes your team made and consent records stay if you delete all CRM data.
+- **You can delete a profile when a customer asks.** Their tags and notes go too; their shipments, store orders and chats stay where they are.
+- **Opt-outs outlive a delete.** Do not contact marks, unsubscribes your team made and consent records stay when you delete a customer or all CRM data, so they still apply if the person comes back.
 - You are responsible for how you use your customers' data, under Malaysia's Personal Data Protection Act 2010, Singapore's Personal Data Protection Act 2012 and Brunei's Personal Data Protection Order, 2025.
 
 ---
@@ -1128,7 +1126,7 @@ Phones and emails are masked on screen. Click the **eye** icon beside one to sho
 No. Shipments you've already booked never change. Edits also update the customer's matching Address Book entries, so new bookings use the new details.
 
 **Does deleting a customer delete their shipments or chats?**
-No. The CRM profile, tags and notes are deleted, with their Do not contact and consent records (see [Delete a customer](#delete-a-customer)). Their shipments, store orders and chats stay where they are.
+No. Only the CRM profile, tags and notes are deleted; their opt-outs stay (see [Delete a customer](#delete-a-customer)). Their shipments, store orders and chats stay where they are.
 
 **Can I download my customer list?**
 No. CRM has no export. A program can read your customers only with a key from CRM's **API** page, which only the owner and CRM Admins can create.
