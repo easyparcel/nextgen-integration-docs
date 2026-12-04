@@ -16,7 +16,7 @@ CRM belongs to your organization in EasyAccount, like WhatsApp Blaster and AI Ag
 6. [Add, edit, merge and split customers](#part-6--add-edit-merge-and-split-customers)
 7. [Segments and tags](#part-7--segments-and-tags)
 8. [Import customers](#part-8--import-customers)
-9. [Activity Log and Settings](#part-9--activity-log-and-settings)
+9. [Activity Log, API and Settings](#part-9--activity-log-api-and-settings)
 10. [Send WhatsApp and email to your customers](#part-10--send-whatsapp-and-email-to-your-customers)
 11. [Where your customers come from](#where-your-customers-come-from)
 12. [Who can do what](#who-can-do-what)
@@ -760,7 +760,7 @@ The summary shows how many customers were **added**, **updated**, **skipped** an
 
 ---
 
-## Part 9 — Activity Log and Settings
+## Part 9 — Activity Log, API and Settings
 
 ### Activity Log
 
@@ -774,6 +774,28 @@ The **Activity Log** shows who changed what in your CRM, and when: adding, editi
 - A data source that stops or starts syncing because your organization lost or regained the product is under **Data Sources**, and accepting updated terms under **Settings and access**.
 - An **Unsubscribe** or **Resubscribe** on Email Marketing's **Customers** page shows in the customer's **Opt-Out History**, not here.
 - EasyParcel Support can open your CRM only as a member of your organization, with that member's access. What they do is recorded and shown as **EasyParcel Support**.
+
+### API keys
+
+The **API** page connects your own systems, or a coding assistant, to CRM. Your developer finds the **Base URL**, **Docs for coding agents**, **Examples** and the **Endpoints** list there. Everyone with a CRM role can open it. Only the organization owner and CRM Admins can see, create and revoke keys.
+
+![CRM's API page](images/crm-63-api.png)
+
+**Create a key**
+
+1. Click **Create API key**.
+2. Give it a **Name** that says which program uses it.
+3. Under **Access**, choose **Read only**, or **Read and write** to also let the program add, edit, merge, split, import and delete customers, and change tags, notes, segments and data sources.
+4. Under **Where can this key be used from?**, keep **Any IP, checked by country**, or choose **Only these IPs** and add your server's addresses.
+5. Click **Create key**, then **Copy key**. The key is shown only this once: put it in a password manager or your server's secrets, then click **I have saved it**.
+
+Your organization can hold 10 active CRM keys. Keys don't expire, and EasyParcel Support can't create one for you. A key reads phones and emails in full, not masked, so keep it out of emails, chats and code other people can see.
+
+When a key is called from a new country, the call is refused, the owner and CRM Admins get an email, and the page shows **A key was blocked: new country**. Approve the country if the call is yours; if not, revoke the key. **Access** beside a key changes its countries or IPs.
+
+**Revoke a key** with the **Revoke** icon beside it. Anything using it stops at once. It stays in the list as **Revoked** and can't be turned back on.
+
+> A key belongs to your organization, not to the person who created it. It keeps working after they leave or lose their CRM role, and what it changes shows in the Activity Log under their name. Revoke a key when the program that uses it should stop.
 
 ### Settings
 
@@ -1006,7 +1028,7 @@ What a person can do in CRM comes from their **CRM role**, which your organizati
 | Import customers | ✅ | ✅ | — | — |
 | Delete a customer | ✅ | ✅ | — | — |
 | Turn data sources on or off, change Settings | ✅ | ✅ | — | — |
-| Create and revoke CRM API keys | ✅ | ✅ | — | — |
+| [Create and revoke CRM API keys](#api-keys) | ✅ | ✅ | — | — |
 | Activity Log | Everyone's | Everyone's | Their own | Their own |
 | Switch CRM on or off, accept updated terms | ✅ | — | — | — |
 | Delete all CRM data | ✅ | — | — | — |
@@ -1035,7 +1057,7 @@ These depend on your organization having the product and on your role in it, not
 - **Your list stays in this organization.** It's built only from the sources you turn on. Other organizations, other merchants and EasyParcel's own marketing never use it.
 - **Chats and emails bring in people, never messages.** From WhatsApp, the AI Agent and Email Marketing, CRM keeps names, phones, emails, chat ids, chat dates and Email Marketing lists, never what was said or sent. The AI Agent's lead notes, which your team writes, come in with the lead; the AI summary is read from AI Agent each time and never kept in CRM. From campaigns, CRM keeps who got each one and what they did with it. Details from WhatsApp, Messenger and Instagram are kept for your organization alone, and leave CRM when you turn the source off.
 - **Phones and emails are masked on screen** until someone reveals one, one at a time. Addresses show in full.
-- **Only the owner and CRM Admins can import**, and they confirm before each import that they're allowed to use the data in the file. CRM has no export. A program can read your customers only with a key from CRM's **API** page, which only the owner and CRM Admins can create.
+- **Only the owner and CRM Admins can import**, and they confirm before each import that they're allowed to use the data in the file. CRM has no export. A program can read or change your customers only with a key from CRM's **API** page, which only the owner and CRM Admins can create (see [API keys](#api-keys)).
 - **Every send follows your opt-outs.** Do not contact and unsubscribes apply to sends from WhatsApp Blaster and Email Marketing too, not only CRM.
 - **Singapore WhatsApp marketing needs consent on record.** CRM leaves out Singapore numbers and WhatsApp accounts without one when you send WhatsApp campaigns to CRM customers.
 - **Every change is recorded** in the Activity Log, including what EasyParcel Support does.
@@ -1129,7 +1151,7 @@ No. Shipments you've already booked never change. Edits also update the customer
 No. Only the CRM profile, tags and notes are deleted; their opt-outs stay (see [Delete a customer](#delete-a-customer)). Their shipments, store orders and chats stay where they are.
 
 **Can I download my customer list?**
-No. CRM has no export. A program can read your customers only with a key from CRM's **API** page, which only the owner and CRM Admins can create.
+No. CRM has no export. A program can read your customers only with a key from CRM's **API** page, which only the owner and CRM Admins can create. See [API keys](#api-keys).
 
 **My import stopped partway.**
 The rows already imported stay saved. Import the file again: phones already on file are matched, so nobody is added twice.
