@@ -1,10 +1,12 @@
 # 🌏 Duties and Taxes at Checkout (DDP)
 
-> **TL;DR:** Tick **Include duties and taxes in international rates**, pick a **Parcel category**, and choose how your **shipping zone rules** treat the duties. Your overseas customers then pay import duties and taxes at checkout, and nothing on delivery. 🎉
+> **TL;DR:** Tick **Include duties and taxes in international rates**, pick a **Parcel category**, and choose how your **shipping zone rules** treat the duties. Your overseas customers then pay import duties and taxes at checkout, and nothing at customs. 🎉
+>
+> ⚠️ This only works for courier services that **offer DDP**. A **DDU only** service in your zone never includes duties and taxes, even with the setting ticked.
 
-When you ship overseas, the receiver usually has to pay **import duties and taxes** when the parcel arrives. Surprise fees at the door mean unhappy customers and returned parcels. 😬
+When you ship overseas, the receiver usually has to pay **import duties and taxes** when the parcel clears customs. Surprise fees before delivery mean unhappy customers and returned parcels. 😬
 
-With **DDP (Delivered Duty Paid)**, the courier pays those duties for you, and your customer pays them **at checkout** together with the shipping fee. No surprises on delivery! 📦✨
+With **DDP (Delivered Duty Paid)**, the courier pays those duties for you, and your customer pays them **at checkout** together with the shipping fee. No surprises at customs! 📦✨
 
 ⏱️ **Time needed:** About 2 minutes
 📍 **Where:** EasyParcel app in Shopify → **Setting** → **Shipping Setting** tab → **Duties and Taxes at Checkout (DDP)**
@@ -27,7 +29,7 @@ With **DDP (Delivered Duty Paid)**, the courier pays those duties for you, and y
 ## ✅ Before You Start
 
 - 🛒 **Live rates are set up** and your **International** shipping zone uses **Easyparcel (via app)** ([Live rates](live-rates.md))
-- 🚚 Your international zones have couriers in the app ([Courier Setting](Courier-Setting.md))
+- 🚚 Your international zones have couriers in the app ([Courier Setting](Courier-Setting.md)), and at least one of them **offers DDP** ([see below](#-check-your-courier-services-offer-ddp))
 
 ---
 
@@ -35,8 +37,8 @@ With **DDP (Delivered Duty Paid)**, the courier pays those duties for you, and y
 
 | | **DDP** (Delivered Duty Paid) | **DDU** (Delivered Duty Unpaid) |
 |---|---|---|
-| 💳 **Who pays duties and taxes?** | Your customer, **at checkout** | Your customer, **on delivery** |
-| 🚪 **At the door** | Nothing more to pay | The courier collects the duties first |
+| 💳 **Who pays duties and taxes?** | Your customer, **at checkout** | Your customer, **at customs** |
+| 🛃 **At customs** | Nothing more to pay. The parcel goes straight on to delivery | The receiver pays the duties and taxes before the parcel is released |
 | 🏷️ **Shipping rate** | Includes the duties and taxes | Shipping only |
 
 > 💡 **Some couriers only ship DDP** to certain countries. Their rates **always** include duties and taxes, whether or not you turn this setting on.
@@ -55,11 +57,26 @@ Here's what changes at checkout for your **international** rates:
 
 | Courier | ☐ **Unticked** (default) | ☑️ **Ticked** |
 |---|---|---|
-| **Offers DDP** | Shipping only. Customer pays duties on delivery | Rate **includes** duties and taxes |
+| **Offers DDP** | Shipping only. Customer pays duties at customs | Rate **includes** duties and taxes |
 | **Only ships DDP** | Rate **includes** duties and taxes | Rate **includes** duties and taxes |
-| **Doesn't offer DDP** | Shipping only | Shipping only, plus an **estimate** of what your customer pays on delivery |
+| **Doesn't offer DDP** (DDU only) | Shipping only | Shipping only, plus an **estimate** of what your customer pays at customs |
 
 > 🇲🇾 **Domestic rates don't change.** Duties and taxes only apply when you ship to another country.
+
+### 🏷️ Check Your Courier Services Offer DDP
+
+> ⚠️ **Ticking the setting isn't enough on its own.** DDP only shows at checkout when the **courier service you chose for the zone** offers it. If a zone only has **DDU only** services, your customers never see a rate with duties and taxes included, even with **Include duties and taxes in international rates** ticked.
+
+When you add a courier to a zone in the app's **Live Rates** tab, each international service is labelled:
+
+| Label | Meaning |
+|---|---|
+| **DDP only** | Always ships DDP to this zone |
+| **DDP & DDU** | DDP at checkout when the setting is ticked |
+| **DDU only** | ❌ Never DDP. Customer always pays duties at customs |
+| **DDP for some countries** | DDP to some of the zone's countries only |
+
+> 💡 **Want DDP for a zone?** Add at least one **DDP only** or **DDP & DDU** service to it.
 
 ---
 
@@ -97,8 +114,8 @@ Each international rate gets a short line under the courier name:
 
 | Line under the rate | What it means |
 |---|---|
-| ✅ **Duties & Taxes Included – RM 881.84** | The rate already includes the duties and taxes. Nothing more to pay on delivery |
-| 💬 **Duties & Taxes Excluded – Est. RM 788.57 (Payable Upon Arrival)** | Shipping only. Your customer pays about this much on delivery |
+| ✅ **Duties & Taxes Included – RM 881.84** | The rate already includes the duties and taxes. Nothing more to pay at customs |
+| 💬 **Duties & Taxes Excluded – Est. RM 788.57 (Payable Upon Arrival)** | Shipping only. The service doesn't offer DDP (DDU only), so your customer pays about this much at customs |
 
 > 👀 **No line under a rate?** It's a domestic rate, the setting is unticked, or there's no estimate for that destination.
 
@@ -113,7 +130,7 @@ Good news: **you don't need to remember who paid for DDP.** The app does it for 
 | How you fulfil | What happens |
 |---|---|
 | 📄 **Single fulfillment** | **DDP** is ticked for you when your customer paid for it |
-| 📚 **Bulk fulfillment** | Orders paid with DDP are booked with DDP |
+| 📚 **Bulk fulfillment** | **DDP** is ticked for you on each parcel whose customer paid for it |
 | ⚡ **Auto fulfillment** | Orders paid with DDP are booked with DDP |
 
 > 💡 You can still book **any** order with DDP yourself, as long as the courier offers it.
@@ -122,30 +139,9 @@ Good news: **you don't need to remember who paid for DDP.** The app does it for 
 
 ## 💡 Good to Know
 
-### 💱 Selling in another currency?
-
-Duties and taxes are worked out from your order value. If your store sells in a currency other than **MYR** or **SGD**, it's converted for you when it's one of these:
-
-**AUD, BND, EUR, GBP, HKD, IDR, INR, JPY, MYR, NZD, PHP, SGD, THB, TWD, USD, VND**
-
-> ⚠️ **Store currency not on the list?** Set a **Conversion Rate** under **Parcel Value Currency Conversion** ([Account Settings](Settings-Guide.md#-parcel-value-settings)). Without one, EasyParcel rates won't show at checkout.
-
-> 📦 **Fulfilling an order in a currency that isn't on the list?** The app shows a red notice. Click **Declare in MYR** (or **SGD**), then enter each item's value in that currency.
-
 ### 🧮 Estimates, not final amounts
 
 The duties and taxes at checkout are **estimated from the order value**. The final amount is worked out when you book the parcel, based on what you declare.
-
-### 🏷️ Which couriers offer DDP?
-
-When you add a courier to a zone in the app's **Live Rates** tab, each international service is labelled:
-
-| Label | Meaning |
-|---|---|
-| **DDP only** | Always ships DDP to this zone |
-| **DDP & DDU** | You can ship with or without DDP |
-| **DDU only** | Customer always pays duties on delivery |
-| **DDP for some countries** | DDP to some of the zone's countries only |
 
 ---
 
