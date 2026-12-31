@@ -93,16 +93,16 @@ Your courier zones can have **rules**: a **flat rate**, an **add-on**, or **free
 
 Each international rate gets a short line under the courier name:
 
-![Checkout shipping methods: EMS shows Duties & Taxes Excluded – Est. RM 777.71 (Payable Upon Arrival), Aramex shows Duties & Taxes Included – RM 870.98](./images/ddp-02-checkout.png)
+![Checkout shipping methods: EMS shows Duties & Taxes Excluded – Est. RM 788.57 (Payable Upon Arrival), Aramex shows Duties & Taxes Included – RM 881.84](./images/ddp-02-checkout.png)
 
 | Line under the rate | What it means |
 |---|---|
-| ✅ **Duties & Taxes Included – RM 870.98** | The rate already includes the duties and taxes. Nothing more to pay on delivery |
-| 💬 **Duties & Taxes Excluded – Est. RM 777.71 (Payable Upon Arrival)** | Shipping only. Your customer pays about this much on delivery |
+| ✅ **Duties & Taxes Included – RM 881.84** | The rate already includes the duties and taxes. Nothing more to pay on delivery |
+| 💬 **Duties & Taxes Excluded – Est. RM 788.57 (Payable Upon Arrival)** | Shipping only. Your customer pays about this much on delivery |
 
 > 👀 **No line under a rate?** It's a domestic rate, the setting is unticked, or there's no estimate for that destination.
 
-> 💱 The duties and taxes on that line are shown in your EasyParcel account currency (**RM** or **S$**).
+> 💱 **Keep the currencies matching.** The duties and taxes on that line are always in your EasyParcel account currency (**RM** or **S$**). If a Shopify market shows prices in another currency (e.g. **$** for the United States), your customer sees the rate in one currency and the duties in another. To avoid confusing them, set that market's currency to **Malaysian Ringgit** (or **Singapore Dollar** for a Singapore account): in Shopify, go to **Markets**, open the market, and change **Currency**.
 
 ---
 
