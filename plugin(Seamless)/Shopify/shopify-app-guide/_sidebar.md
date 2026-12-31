@@ -7,4 +7,5 @@
   - [Account Settings](Settings-Guide.md)
   - [Courier Setting](Courier-Setting.md)
   - [Live rates](live-rates.md)
+  - [Duties & taxes at checkout (DDP)](checkout-ddp.md)
   - [FAQ](faq.md)
