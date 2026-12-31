@@ -110,12 +110,12 @@ Your courier zones can have **rules**: a **flat rate**, an **add-on**, or **free
 
 Each international rate gets a short line under the courier name:
 
-![Checkout shipping methods: EMS shows Duties & Taxes Excluded – Est. RM 788.57 (Payable Upon Arrival), Aramex shows Duties & Taxes Included – RM 881.84](./images/ddp-02-checkout.png)
+![Checkout shipping methods: EMS shows Duties & Taxes Excluded – Est. RM 71.52 (Payable Upon Arrival), Aramex shows Duties & Taxes Included – RM 176.41](./images/ddp-02-checkout.png)
 
 | Line under the rate | What it means |
 |---|---|
-| ✅ **Duties & Taxes Included – RM 881.84** | The rate already includes the duties and taxes. Nothing more to pay at customs |
-| 💬 **Duties & Taxes Excluded – Est. RM 788.57 (Payable Upon Arrival)** | Shipping only. The service doesn't offer DDP (DDU only), so your customer pays about this much at customs |
+| ✅ **Duties & Taxes Included – RM 176.41** | The rate already includes the duties and taxes. Nothing more to pay at customs |
+| 💬 **Duties & Taxes Excluded – Est. RM 71.52 (Payable Upon Arrival)** | Shipping only. The service doesn't offer DDP (DDU only), so your customer pays about this much at customs |
 
 > 👀 **No line under a rate?** It's a domestic rate, the setting is unticked, or there's no estimate for that destination.
 
