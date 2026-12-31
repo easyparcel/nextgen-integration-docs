@@ -126,6 +126,8 @@ That's it! 🥳 Your customers will now see **live EasyParcel courier rates** at
 
 > 🔗 **Bonus:** The courier your customer picks shows up in the **Delivery Method** column on your **Orders** page, and is selected for you automatically when you fulfil the order. ✨
 
+> 🌏 **Shipping overseas?** Let your customers pay import duties and taxes at checkout, so they pay nothing on delivery. 👉 [Duties and Taxes at Checkout (DDP)](checkout-ddp.md)
+
 ---
 
 <p align="center">
