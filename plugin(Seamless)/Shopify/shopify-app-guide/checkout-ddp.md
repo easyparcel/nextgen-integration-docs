@@ -78,6 +78,9 @@ When you add a courier to a zone in the app's **Live Rates** tab, each internati
 
 > 💡 **Want DDP for a zone?** Add at least one **DDP only** or **DDP & DDU** service to it.
 
+<img alt="image" src="https://github.com/user-attachments/assets/3b2bc1a8-0afa-4c08-97b6-c5be55a35879" />
+
+
 ---
 
 ## 🏷️ Step 2: Choose a Parcel Category
